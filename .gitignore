@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+hospital_agent.db
+hospital_agent.db-*
+medipilot_staff.db
+medipilot_staff.db-*
+backups/
+.env
+.github/modernize/.runtime/

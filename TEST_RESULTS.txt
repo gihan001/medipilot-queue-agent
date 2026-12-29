@@ -1,0 +1,19 @@
+MediPilot OPD and clinic verification
+====================================
+Automated command: .\.venv\Scripts\python.exe -B -m unittest
+Result: 39 tests passed against temporary SQLite databases. Coverage includes
+permanent patient IDs, walk-in and repeat check-in, staff-only priority,
+room reuse, clinic referrals and follow-ups, patient isolation, scheduling
+conflicts, same-clinic alternatives, and existing staff approval and agent
+workflows.
+
+Browser command: node browser_smoke.cjs
+Result: Passed in Edge for Administrator, Doctor, Nurse, and Patient.
+Verified that patient registration stays separate from OPD check-in and
+that the patient clinic workflow proceeds after an authorized referral.
+Staff referral selection is also covered by AppTest.
+
+Both live SQLite databases passed integrity_check and foreign_key_check.
+All existing accounts, IDs and records matched the pre-migration backups in
+backups/20261211-185934-024727-opd-clinic.
+
